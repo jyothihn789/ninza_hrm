@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-18T12:04:27 IST" name="Default suite" finished-at="2025-12-18T12:06:06 IST" duration-ms="98841">
+    <groups>
+    </groups>
+    <test started-at="2025-12-18T12:04:27 IST" name="Default test" finished-at="2025-12-18T12:06:06 IST" duration-ms="98841">
+      <class name="ninza_hrm.CreateProjectTest">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:ninza_hrm.CreateProjectTest@8c3b9d]" started-at="2025-12-18T12:04:27 IST" name="configBS" finished-at="2025-12-18T12:04:27 IST" duration-ms="417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="configBC()[pri:0, instance:ninza_hrm.CreateProjectTest@8c3b9d]" started-at="2025-12-18T12:04:27 IST" name="configBC" finished-at="2025-12-18T12:05:05 IST" duration-ms="37645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:ninza_hrm.CreateProjectTest@8c3b9d]" started-at="2025-12-18T12:05:05 IST" name="configBM" finished-at="2025-12-18T12:05:05 IST" duration-ms="498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="CreateEmployeeTest()[pri:0, instance:ninza_hrm.CreateProjectTest@8c3b9d]" started-at="2025-12-18T12:05:05 IST" name="CreateEmployeeTest" finished-at="2025-12-18T12:05:16 IST" duration-ms="10908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateEmployeeTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:ninza_hrm.CreateProjectTest@8c3b9d]" started-at="2025-12-18T12:05:16 IST" name="configAM" finished-at="2025-12-18T12:05:35 IST" duration-ms="18506" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:ninza_hrm.CreateProjectTest@8c3b9d]" started-at="2025-12-18T12:05:35 IST" name="configBM" finished-at="2025-12-18T12:05:35 IST" duration-ms="391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createProjectTest()[pri:0, instance:ninza_hrm.CreateProjectTest@8c3b9d]" started-at="2025-12-18T12:05:35 IST" name="createProjectTest" finished-at="2025-12-18T12:05:43 IST" duration-ms="7621" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProjectTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:ninza_hrm.CreateProjectTest@8c3b9d]" started-at="2025-12-18T12:05:43 IST" name="configAM" finished-at="2025-12-18T12:06:06 IST" duration-ms="22934" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:ninza_hrm.CreateProjectTest@8c3b9d]" started-at="2025-12-18T12:06:06 IST" name="configAC" finished-at="2025-12-18T12:06:06 IST" duration-ms="285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+        <test-method is-config="true" signature="configAS()[pri:0, instance:ninza_hrm.CreateProjectTest@8c3b9d]" started-at="2025-12-18T12:06:06 IST" name="configAS" finished-at="2025-12-18T12:06:06 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAS -->
+      </class> <!-- ninza_hrm.CreateProjectTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
